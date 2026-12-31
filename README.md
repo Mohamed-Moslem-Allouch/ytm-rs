@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Tracked Fork:** This is a fork of [**grapedjuice/aeri** (ytm-rs)](https://github.com/grapedjuice/aeri) — a fast, native Rust YouTube Music desktop client built with egui and 
+odio (no Electron). For official releases and discussions, see the upstream repository.
+
 <div align="center">
   <img src="assets/icon/icon.png" alt="ytm-rs app icon" width="96">
   <h1>ytm-rs</h1>
@@ -328,3 +332,4 @@ Thanks to everyone who has sent code, features and fixes to ytm-rs.
 </p>
 
 See everyone on the [contributors page](https://github.com/grapedjuice/ytm-rs/graphs/contributors).
+
